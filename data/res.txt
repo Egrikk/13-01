@@ -1,0 +1,91 @@
+egrik@egrik:~$ sudo nmap -sS 192.168.31.119
+[sudo] password for egrik:
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-02-26 19:05 UTC
+Nmap scan report for 192.168.31.119
+Host is up (0.017s latency).
+Not shown: 977 closed tcp ports (reset)
+PORT     STATE SERVICE
+21/tcp   open  ftp
+22/tcp   open  ssh
+23/tcp   open  telnet
+25/tcp   open  smtp
+53/tcp   open  domain
+80/tcp   open  http
+111/tcp  open  rpcbind
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+512/tcp  open  exec
+513/tcp  open  login
+514/tcp  open  shell
+1099/tcp open  rmiregistry
+1524/tcp open  ingreslock
+2049/tcp open  nfs
+2121/tcp open  ccproxy-ftp
+3306/tcp open  mysql
+5432/tcp open  postgresql
+5900/tcp open  vnc
+6000/tcp open  X11
+6667/tcp open  irc
+8009/tcp open  ajp13
+8180/tcp open  unknown
+MAC Address: 08:00:27:91:A7:72 (Oracle VirtualBox virtual NIC)
+
+Nmap done: 1 IP address (1 host up) scanned in 0.47 seconds
+egrik@egrik:~$ sudo nmap -sA 192.168.31.119
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-02-26 19:06 UTC
+Nmap scan report for 192.168.31.119
+Host is up (0.0018s latency).
+All 1000 scanned ports on 192.168.31.119 are in ignored states.
+Not shown: 1000 unfiltered tcp ports (reset)
+MAC Address: 08:00:27:91:A7:72 (Oracle VirtualBox virtual NIC)
+
+Nmap done: 1 IP address (1 host up) scanned in 0.39 seconds
+egrik@egrik:~$ sudo nmap -sX 192.168.31.119
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-02-26 19:07 UTC
+Nmap scan report for 192.168.31.119
+Host is up (0.0041s latency).
+Not shown: 977 closed tcp ports (reset)
+PORT     STATE         SERVICE
+21/tcp   open|filtered ftp
+22/tcp   open|filtered ssh
+23/tcp   open|filtered telnet
+25/tcp   open|filtered smtp
+53/tcp   open|filtered domain
+80/tcp   open|filtered http
+111/tcp  open|filtered rpcbind
+139/tcp  open|filtered netbios-ssn
+445/tcp  open|filtered microsoft-ds
+512/tcp  open|filtered exec
+513/tcp  open|filtered login
+514/tcp  open|filtered shell
+1099/tcp open|filtered rmiregistry
+1524/tcp open|filtered ingreslock
+2049/tcp open|filtered nfs
+2121/tcp open|filtered ccproxy-ftp
+3306/tcp open|filtered mysql
+5432/tcp open|filtered postgresql
+5900/tcp open|filtered vnc
+6000/tcp open|filtered X11
+6667/tcp open|filtered irc
+8009/tcp open|filtered ajp13
+8180/tcp open|filtered unknown
+MAC Address: 08:00:27:91:A7:72 (Oracle VirtualBox virtual NIC)
+
+Nmap done: 1 IP address (1 host up) scanned in 1.68 seconds
+egrik@egrik:~$ sudo nmap -sU 192.168.31.119
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-02-26 19:07 UTC
+Nmap scan report for 192.168.31.119
+Host is up (0.0090s latency).
+Not shown: 992 closed udp ports (port-unreach)
+PORT      STATE         SERVICE
+53/udp    open          domain
+68/udp    open|filtered dhcpc
+69/udp    open|filtered tftp
+111/udp   open          rpcbind
+137/udp   open          netbios-ns
+138/udp   open|filtered netbios-dgm
+2049/udp  open          nfs
+21842/udp open|filtered unknown
+MAC Address: 08:00:27:91:A7:72 (Oracle VirtualBox virtual NIC)
+
+Nmap done: 1 IP address (1 host up) scanned in 2683.42 seconds
